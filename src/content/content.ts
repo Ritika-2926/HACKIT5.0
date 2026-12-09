@@ -53,13 +53,7 @@ export const cbccCertificateData = {
   certDate: '24-HOUR MARATHON',
   applicantText: 'DEPARTMENT OF INFORMATION TECHNOLOGY, SVCE — AIT · CSI · CYBER NOVA',
   committeeHeader: 'EXAMINING COMMITTEE',
-  committeeMembers: [
-    '1. SMT. DEBUG DEVI',
-    '2. SHRI. SYNTAX ERROR',
-    '3. SMT. PULL REQUEST',
-    '4. SHRI. DEADLINE KUMAR',
-    '5. SHRI. COMMIT MANI, EXAMINING OFFICER',
-  ],
+  committeeMembers: [],
   stampText: 'PASSED',
 };
 

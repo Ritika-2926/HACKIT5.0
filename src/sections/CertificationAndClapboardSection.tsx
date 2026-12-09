@@ -191,14 +191,7 @@ export const CertificationAndClapboardSection: React.FC = () => {
                     </p>
                   </div>
 
-                  {/* COMMITTEE MEMBERS */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 px-2 sm:px-3 py-2 text-xs font-bold text-[#1A1814]">
-                    {cbccCertificateData.committeeMembers.map((member) => (
-                      <div key={member} className="leading-relaxed">
-                        {member}
-                      </div>
-                    ))}
-                  </div>
+                  {/* COMMITTEE MEMBERS — REMOVED */}
 
                   {/* APPLICANT AND PRODUCER */}
                   <div className="border-t border-[#1A1814]/25 pt-4 space-y-3 text-xs">

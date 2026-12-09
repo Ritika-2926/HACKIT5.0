@@ -6,7 +6,7 @@
 
 import React, { useState } from 'react';
 
-import { FAQSection } from './sections/FAQSection';
+//import { FAQSection } from './sections/FAQSection';
 import { cinemaSound } from './utils/sound';
 
 import { OpeningSequence } from './components/OpeningSequence';
@@ -45,15 +45,16 @@ export default function App() {
   };
 
   // Continue after selecting a problem statement.
-  const handleProblemContinue = () => {
-    if (!selectedProblem) return;
+  // Continue after selecting a problem statement.
+const handleProblemContinue = () => {
+  if (!selectedProblem) return;
 
-    cinemaSound.playProjectorClick();
+  cinemaSound.playProjectorClick();
 
-    document.getElementById('faq')?.scrollIntoView({
-      behavior: 'smooth',
-    });
-  };
+  document.getElementById('timeline')?.scrollIntoView({
+    behavior: 'smooth',
+  });
+};
 
   return (
     <div className="min-h-screen bg-[#050404] text-[#F6EFE3] relative">
@@ -133,8 +134,7 @@ export default function App() {
         {/* Organisers */}
         <OrganisersSection />
 
-        {/* FAQ */}
-        <FAQSection />
+        
 
       </main>
 

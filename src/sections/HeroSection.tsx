@@ -268,7 +268,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRegisterClick }) => 
 
               <div className="font-cinema-serif font-bold text-sm sm:text-lg tracking-[0.1em] uppercase text-[#F2ECE1]/90 leading-relaxed space-y-2">
                 <p>                    <span className="text-2xl text-[#E5A93C]">✦ </span>
-  Association Of Information Technology</p>
+  Association Of Information Technologists</p>
                 <p>                    <span className="text-2xl text-[#E5A93C]">✦   </span>
    Computer Society of India - Svce Branch</p>
                 <p>                    <span className="text-2xl text-[#E5A93C]">✦ </span>

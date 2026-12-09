@@ -70,7 +70,7 @@ export const OrganisersSection: React.FC = () => {
             : '/assets/cybernova-group.jpeg'
       }
       alt={`${club.fullName} group photo`}
-      className="w-full h-full object-cover"
+      className="w-full h-full object-contain"
     />
   </div>
 
