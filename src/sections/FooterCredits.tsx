@@ -6,7 +6,7 @@ import { CinemaReveal } from '../components/CinemaReveal';
 
 export const FooterCredits: React.FC = () => {
   return (
-    <footer className="bg-[#040303] text-[#F2ECE1] pt-20 pb-14">
+    <footer className="bg-[#040303] text-[#F2ECE1] pt-10 pb-14">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center space-y-12">
         {/* Theatrical Credit Roll Header with Arched Mahaan Title */}
         <div className="flex flex-col items-center space-y-2">

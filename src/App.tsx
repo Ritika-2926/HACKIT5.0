@@ -14,6 +14,7 @@ import { CinematicFxLayer } from './components/CinematicFxLayer';
 import { FilmReelDivider } from './components/FilmReelDivider';
 import { Navbar } from './components/Navbar';
 
+import { ContactSection } from './sections/ContactSection';
 import { HeroSection } from './sections/HeroSection';
 import { ObjectivesSection } from './sections/ObjectivesSection';
 import { StorySection } from './sections/StorySection';
@@ -133,6 +134,9 @@ const handleProblemContinue = () => {
 
         {/* Organisers */}
         <OrganisersSection />
+
+        {/* Contact Us */}
+        <ContactSection />
 
         
 
